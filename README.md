@@ -50,6 +50,7 @@
 | [2614-prime-in-diagonal](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/2614-prime-in-diagonal) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -269,6 +270,7 @@
 | [2256-minimum-average-difference](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/2256-minimum-average-difference) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2485-find-the-pivot-integer](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/2485-find-the-pivot-integer) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -280,6 +282,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Game Theory
@@ -583,4 +586,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
