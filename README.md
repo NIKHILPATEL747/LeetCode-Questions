@@ -154,6 +154,7 @@
 | [0168-excel-sheet-column-title](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/0168-excel-sheet-column-title) |
 | [0264-ugly-number-ii](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/0326-power-of-three) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/0507-perfect-number) |
@@ -601,4 +602,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/NIKHILPATEL747/LeetCode-Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
